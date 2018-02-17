@@ -14,12 +14,15 @@ Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sourc
 Lancement d'une nouvelle partie : 
 * Nous jouerons avec un jeux de 26 cartes (donc 13 paires)
 * Si _init = false on exécute la méthode _initializeCards()_ (le jeux n'est pas initialisé)
-* initializeCards : 
-> Une boucle for qui tournera 13 fois dans une boucle for qui tournera 2 fois (on a les cartes en double on va donc attribuer à nos 26 cartes 'vides' 13 valeurs différentes 2 fois)
-> principe d'un tour de boucle i étant l'index : 
+* _initializeCards()_ : 
+> * Une boucle for qui tournera 13 fois dans une boucle for qui tournera 2 fois (on a les cartes en double on va donc attribuer à nos 26 cartes 'vides' 13 valeurs différentes 2 fois)
+> * principe d'un tour de boucle i étant l'index : 
 >> test commence à false & choice à 0 / dans une boucle while tant que test est faux nous attribuons à choice une valeur aléatoire entre 0 & 25, si la carte n°choice n'a pas de valeur attribué on lui donne la valeur i
-> nos 26 cartes ont désormais 13 valeurs différentes x 2
-> dans une boucle foreach nous parcourons nos cartes et chacune d'elle exécutons la méthode _setupGraphics()_
+> * nos 26 cartes ont désormais 13 valeurs différentes x 2
+> * dans une boucle foreach nous parcourons nos cartes et chacune d'elle exécutons la méthode _setupGraphics()_
+> toutes nos cartes ont une valeur & un dessin attribué _init passe à true on peut jouer !
+
+* _setupGraphics()_ : 
 
 ## <a name="playerprefs">PlayerPrefs</a>
 
