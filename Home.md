@@ -1,6 +1,6 @@
 # Unity Project for Android : Manuel d'exploitation
 
-<img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot1.PNG" width="25%" height="25%"><img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot2.PNG" width="25%" height="25%">
+<img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot1.PNG" width="33%" height="33%"><img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot2.PNG" width="33%" height="33%">
 
 Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs rencontrés en codant avec unity snif ! non en vrai c'est vraiment sympa unity :) je part donc sur un jeux de carte ; Le memory pour ceux qui ne sont pas familier avec le principe on doit retrouver toutes les paires identiques dans un jeux de cartes posé face contre terre.
 
