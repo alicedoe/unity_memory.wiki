@@ -35,6 +35,9 @@ On utilisera les PlayerPrefs pour sauvegarder des info que l'on pourra réutilis
 ## <a name="lmgene">Localization Manager : générale</a>
 
 On dit merci à unity et leur live training complet pour expliquer comment gérer les traductions de manière basique mais suffisante pour un petit jeux (ils expliquent même comment créer un éditeur json pour éditer en live via unity ses fichiers de traduction - je ne l'ai pas inclus dans ce jeux)
+
 [![Alt text](https://i.ytimg.com/vi/5Kt9jbnqzKA/hqdefault.jpg?sqp=-oaymwEZCNACELwBSFXyq4qpAwsIARUAAIhCGAFwAQ==&rs=AOn4CLCSEs0lbEtf4u98k0hKaJH_lpJmRA)](https://www.youtube.com/watch?v=5Kt9jbnqzKA)
 
 ## <a name="lmandroid">Localization Manager : spécificité Android</a>
+
+Malheureusement quand nous passons notre jeux en version Android il faut revoir quelques petites choses concernant les traductions, notamment la manière d'ouvrir le fichier json (plus d'explications à venir j'ai pas finis de tout réparer !!) 
