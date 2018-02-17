@@ -19,7 +19,7 @@ Lancement d'une nouvelle partie :
 > * principe d'un tour de boucle i étant l'index : 
 >> test commence à false & choice à 0 / dans une boucle while tant que test est faux nous attribuons à choice une valeur aléatoire entre 0 & 25, si la carte n°choice n'a pas de valeur attribué on lui donne la valeur i, test passe à false on sort de while (et ainsi de suite pour les 26 cartes)
 > * nos 26 cartes ont désormais 13 valeurs différentes x 2
-> * dans une boucle foreach nous parcourons nos cartes et chacune d'elle exécutons la méthode _setupGraphics()_
+> * dans une boucle foreach nous parcourons nos cartes et sur chacune d'elle exécutons la méthode _setupGraphics()_ (méthode de l'objet _cards_)
 > toutes nos cartes ont une valeur & un dessin attribué _init passe à true on peut jouer !
 
 * _setupGraphics()_ : l'objet _cards_ possède un attribut __cardBack_ et __cardFace_, cette méthode initialise ces 2 attributs en attribuant l'image (toutes les cartes ont le même dos) du dos de la carte & l'image du devant de la carte qui correspond à la valeur qui lui a été attribué puis elle execute la méthode _flipCards()_
