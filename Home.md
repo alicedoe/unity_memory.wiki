@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot1.PNG" width="50%" height="50%">
 
-Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sources où j'ai trouvé les informations nécessaires
+Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs rencontrés en codant avec unity snif ! non en vrai c'est vraiment sympa unity :)
 
 1. [Algorithme](#algorithme)
 2. [PlayerPrefs](#playerprefs)
