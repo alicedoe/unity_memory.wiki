@@ -30,6 +30,8 @@ Voilà pour le principe d'initialisation d'une partie
 
 ## <a name="playerprefs">PlayerPrefs</a>
 
+On utilisera les PlayerPrefs pour sauvegarder des info que l'on pourra réutiliser quand on fera une autre partie, cas typique : la sauvegarde du meilleur score / temps, la langue par défaut choisie etc ...
+
 ## <a name="lmgene">Localization Manager : générale</a>
 
 ## <a name="lmandroid">Localization Manager : spécificité Android</a>
