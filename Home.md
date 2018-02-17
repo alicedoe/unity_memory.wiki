@@ -34,4 +34,6 @@ On utilisera les PlayerPrefs pour sauvegarder des info que l'on pourra réutilis
 
 ## <a name="lmgene">Localization Manager : générale</a>
 
+[![Alt text](https://img.youtube.com/vi/VID/0.jpg)](https://www.youtube.com/watch?v=5Kt9jbnqzKA)
+
 ## <a name="lmandroid">Localization Manager : spécificité Android</a>
