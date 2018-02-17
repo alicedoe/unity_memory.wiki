@@ -4,8 +4,8 @@
 
 Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sources où j'ai trouvé les informations nécessaires
 
-1. Algorithme
-2. Organisation des repertoires
+1. Organisation des répertoires
+2. Algorithme
 3. PlayerPrefs
 4. Localization Manager : générale
-5. Localization Manager : spécificité d'android
+5. Localization Manager : spécificité d'Android
