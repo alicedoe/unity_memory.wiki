@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot1.PNG" width="50%" height="50%">
 
-Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs rencontrés en codant avec unity snif ! non en vrai c'est vraiment sympa unity :)
+Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs rencontrés en codant avec unity snif ! non en vrai c'est vraiment sympa unity :) je part donc sur un jeux de carte ; Le memory pour ceux qui ne sont pas familier avec le principe on doit retrouver toutes les paires identiques dans un jeux de cartes posé face contre terre.
 
 1. [Algorithme](#algorithme)
 2. [PlayerPrefs](#playerprefs)
