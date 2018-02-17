@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/alicedoe/unity_memory/master/public/screenshot1.PNG" width="50%" height="50%">
 
-Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sources ou j'ai trouvé les informations nécessaires
+Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sources où j'ai trouvé les informations nécessaires
 
 1. Algorithme
 2. Organisation des repertoires
