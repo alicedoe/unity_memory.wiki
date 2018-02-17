@@ -22,7 +22,7 @@ Lancement d'une nouvelle partie :
 > * dans une boucle foreach nous parcourons nos cartes et chacune d'elle exécutons la méthode _setupGraphics()_
 > toutes nos cartes ont une valeur & un dessin attribué _init passe à true on peut jouer !
 
-* _setupGraphics()_ : 
+* _setupGraphics()_ : l'objet _cards_ possède un attribut __cardBack_ et __cardFace_, cette méthode initialise ces 2 attributs en attribuant l'image (toutes les cartes ont le même dos) du dos de la carte & l'image du devant de la carte qui correspond à la valeur qui lui a été attribué puis elle execute la méthode _flipCards()_ chargée d'afficher le dos de la carte pour démarrer la partie
 
 ## <a name="playerprefs">PlayerPrefs</a>
 
