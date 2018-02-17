@@ -4,13 +4,10 @@
 
 Petit wiki pour ne pas oublier comment tout fonctionne et référencer les sources où j'ai trouvé les informations nécessaires
 
-1. [Organisation des répertoires](#repertoire)
-2. [Algorithme](#algorithme)
-3. [PlayerPrefs](#playerprefs)
-4. [Localization Manager : générale](#lmgene)
-5. [Localization Manager : spécificité Android](#lmandroid)
-
-## <a name="repertoire">Organisation des répertoires</a>
+1. [Algorithme](#algorithme)
+2. [PlayerPrefs](#playerprefs)
+3. [Localization Manager : générale](#lmgene)
+4. [Localization Manager : spécificité Android](#lmandroid)
 
 ## <a name="algorithme">Algorithme</a>
 
