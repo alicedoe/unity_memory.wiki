@@ -55,15 +55,15 @@ Malheureusement quand nous passons notre jeux en version Android il faut revoir 
         #elif UNITY_ANDROID
                         string sourcePath = "jar:file://" + Application.dataPath + "!/assets/" + fileName;
         #endif
-if (sourcePath.Contains("://"))
-        {
-            // Android  
-            WWW www = new WWW(sourcePath);
-            while (!www.isDone) {; }                // Wait for download to complete - not pretty at all but easy hack for now 
-            if (string.IsNullOrEmpty(www.error))
-            {
-                File.WriteAllBytes(destinationPath, www.bytes);
-                StreamReader reader = new StreamReader(destinationPath);
+`if (sourcePath.Contains("://"))`
+        `{`
+            `// Android  `
+            `WWW www = new WWW(sourcePath);`
+            `while (!www.isDone) {; }                // Wait for download to complete - not pretty at all but easy hack for now `
+            `if (string.IsNullOrEmpty(www.error))`
+            `{`
+                `File.WriteAllBytes(destinationPath, www.bytes);`
+                `StreamReader` reader = new StreamReader(destinationPath);
                 var jsonString = reader.ReadToEnd();
                 LocalizationData loadedData = JsonUtility.FromJson<LocalizationData>(jsonString);
                 for (int i = 0; i < loadedData.items.Length; i++)
