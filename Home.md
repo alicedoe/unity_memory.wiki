@@ -61,29 +61,35 @@ Déjà on doit rajouter un test afin d'adapter le lien du fichier de traduction 
 
 Si nous sommes sur Android nous devons donc charger le fichier de cette manière :
 ```c#
-if (sourcePath.Contains("://"))
+        if (sourcePath.Contains("://"))
         {
-            // Android  
             WWW www = new WWW(sourcePath);
-            while (!www.isDone) {; }
+            while (!www.isDone) {; } 
             if (string.IsNullOrEmpty(www.error))
             {
                 File.WriteAllBytes(destinationPath, www.bytes);
                 StreamReader reader = new StreamReader(destinationPath);
-                var jsonString = reader.ReadToEnd();
-                LocalizationData loadedData = JsonUtility.FromJson<LocalizationData>(jsonString);
-                for (int i = 0; i < loadedData.items.Length; i++)
-                {            
-                    localizedText.Add(loadedData.items[i].key, loadedData.items[i].value);
-                }
+                jsonString = reader.ReadToEnd();
                 reader.Close();
             }
             else
             {
-                Debug.Log("ERROR: the file DB named " + fileName + " doesn't exist in the StreamingAssets Folder, please copy it there.");
+                Debug.LogError("Cannot find file ! : " + fileName);
             }
         }
-else {
-        // We are playing on computer
-}
+```
+
+Version non Android :
+```c#
+        else
+        {
+            if (File.Exists(sourcePath))
+            {
+                jsonString = File.ReadAllText(sourcePath);
+            }
+            else
+            {
+                Debug.LogError("Cannot find file ! : " + fileName);
+            }
+        }
 ```
