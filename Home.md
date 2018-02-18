@@ -4,10 +4,13 @@
 
 Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs rencontrés en codant avec unity snif ! non en vrai c'est vraiment sympa unity :) je part donc sur un jeux de carte ; Le memory pour ceux qui ne sont pas familier avec le principe on doit retrouver toutes les paires identiques dans un jeux de cartes posé face contre terre.
 
+0. [Astuces](#astuces)
 1. [Algorithme](#algorithme)
 2. [PlayerPrefs](#playerprefs)
 3. [Localization Manager : générale](#lmgene)
 4. [Localization Manager : spécificité Android](#lmandroid)
+
+## <a name="astuces">Astuces</a>
 
 ## <a name="algorithme">Algorithme</a>
 
