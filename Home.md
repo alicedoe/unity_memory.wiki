@@ -55,7 +55,7 @@ Malheureusement quand nous passons notre jeux en version Android il faut revoir 
         #elif UNITY_ANDROID
                         string sourcePath = "jar:file://" + Application.dataPath + "!/assets/" + fileName;
         #endif
-```if (sourcePath.Contains("://"))
+``if (sourcePath.Contains("://"))
         {
             // Android  
             WWW www = new WWW(sourcePath);
@@ -76,4 +76,4 @@ Malheureusement quand nous passons notre jeux en version Android il faut revoir 
             {
                 Debug.Log("ERROR: the file DB named " + fileName + " doesn't exist in the StreamingAssets Folder, please copy it there.");
             }
-        }```
+        }``
