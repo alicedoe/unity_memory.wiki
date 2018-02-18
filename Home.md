@@ -50,8 +50,8 @@ On dit merci à unity et leur live training complet pour expliquer comment gére
 
 Malheureusement quand nous passons notre jeux en version Android il faut revoir quelques petites choses concernant les traductions, notamment la manière d'ouvrir le fichier json.
 
-`#if UNITY_EDITOR\
-     string sourcePath = Path.Combine(Application.streamingAssetsPath, fileName);\
-#elif UNITY_ANDROID\
-     string sourcePath = "jar:file://" + Application.dataPath + "!/assets/" + fileName;\
-#endif`
+        #if UNITY_EDITOR
+                        string sourcePath = Path.Combine(Application.streamingAssetsPath, fileName);                
+        #elif UNITY_ANDROID
+                        string sourcePath = "jar:file://" + Application.dataPath + "!/assets/" + fileName;
+        #endif
