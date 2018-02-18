@@ -12,6 +12,11 @@ Petit wiki de référence pour ne rien oublier et pleurer sur mes malheurs renco
 
 ## <a name="astuces">Astuces</a>
 
+> Comment déboguer avec un tel android : 
+> Via Visual studio : Menu déboguer / Attacher le débogueur Unity / Attacher adresse ip en entrée / indiquer l'ip du téléphone + son port
+> Ligne de commande : exécuter adb logcat -s Unity PackageManager dalvikvm DEBUG
+> il faut les tools android qui comportent la commande adb / le téléphone en mode developpeur / et peut être la version unity de visual studio (je ne sais pas si elle est différente de la version standard)
+
 ## <a name="algorithme">Algorithme</a>
 
 Lancement d'une nouvelle partie : 
